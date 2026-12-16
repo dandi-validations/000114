@@ -1,0 +1,65 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:36:20,871 [    INFO] Validating 30 files
+2026-12-16 02:36:30,382 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:30,683 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:30,933 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:30,961 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:31,845 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:32,114 [    INFO] [1/30] sub-V85/sub-V85_ses-12102017_ecephys.nwb: 2 issues
+2026-12-16 02:36:32,114 [    INFO] [2/30] sub-V85/sub-V85_ses-12102017-2_ecephys.nwb: 1 issue
+2026-12-16 02:36:32,114 [    INFO] [3/30] sub-ROV44/sub-ROV44_ses-Day 1-obs_ophys.nwb: 5 issues
+2026-12-16 02:36:32,229 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:32,273 [    INFO] [4/30] sub-ROV45/sub-ROV45_ses-Day 1-obs_ophys.nwb: 5 issues
+2026-12-16 02:36:32,302 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:32,309 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:33,970 [    INFO] [5/30] sub-ROV41/sub-ROV41_ses-Day 3-retrieval_ophys.nwb: 6 issues
+2026-12-16 02:36:34,122 [    INFO] [6/30] sub-ROV41/sub-ROV41_ses-Day 1-obs_ophys.nwb: 6 issues
+2026-12-16 02:36:34,325 [    INFO] [7/30] sub-ROV41/sub-ROV41_ses-Day 2-obs_ophys.nwb: 6 issues
+2026-12-16 02:36:34,401 [    INFO] [8/30] sub-ROV41/sub-ROV41_ses-Day 2-retrieval_ophys.nwb: 6 issues
+2026-12-16 02:36:36,569 [    INFO] [9/30] sub-ROV49/sub-ROV49_ses-Day 1-obs_ophys.nwb: 5 issues
+2026-12-16 02:36:36,665 [    INFO] [10/30] sub-ROV41/sub-ROV41_ses-Day 3-obs_ophys.nwb: 6 issues
+2026-12-16 02:36:37,240 [    INFO] [11/30] sub-ROV41/sub-ROV41_ses-Day 1-retrieval_ophys.nwb: 6 issues
+2026-12-16 02:36:37,535 [    INFO] [12/30] sub-ROV40/sub-ROV40_ses-Day 3-retrieval_ophys.nwb: 6 issues
+2026-12-16 02:36:38,398 [    INFO] [13/30] sub-ROV40/sub-ROV40_ses-Day 1-obs_ophys.nwb: 6 issues
+2026-12-16 02:36:39,252 [    INFO] [14/30] sub-ROV40/sub-ROV40_ses-Day 2-retrieval_ophys.nwb: 6 issues
+2026-12-16 02:36:39,365 [    INFO] [15/30] sub-ROV40/sub-ROV40_ses-Day 1-retrieval_ophys.nwb: 6 issues
+2026-12-16 02:36:39,365 [    INFO] [16/30] sub-ROV40/sub-ROV40_ses-Day 2-obs_ophys.nwb: 6 issues
+2026-12-16 02:36:40,917 [    INFO] [17/30] sub-ROV40/sub-ROV40_ses-Day 3-obs_ophys.nwb: 6 issues
+2026-12-16 02:36:41,661 [    INFO] [18/30] sub-V118/sub-V118_ses-03212018_ecephys.nwb: 1 issue
+2026-12-16 02:36:41,998 [    INFO] [19/30] sub-V118/sub-V118_ses-03222018_ecephys.nwb: 2 issues
+2026-12-16 02:36:42,643 [    INFO] [20/30] sub-V118/sub-V118_ses-03192018_ecephys.nwb: 1 issue
+2026-12-16 02:36:43,333 [    INFO] [21/30] sub-ROV43/sub-ROV43_ses-Day 1-obs_ophys.nwb: 5 issues
+2026-12-16 02:36:45,148 [    INFO] [22/30] sub-V111/sub-V111_ses-03062018_ecephys.nwb: 3 issues
+2026-12-16 02:36:45,868 [    INFO] [23/30] sub-V118/sub-V118_ses-03182018_ecephys.nwb: 2 issues
+2026-12-16 02:36:46,091 [    INFO] [24/30] sub-V111/sub-V111_ses-03032018_ecephys.nwb: 3 issues
+2026-12-16 02:36:46,162 [    INFO] [25/30] sub-V110/sub-V110_ses-03032018_ecephys.nwb: 3 issues
+2026-12-16 02:36:47,831 [    INFO] [26/30] sub-V111/sub-V111_ses-03052018_ecephys.nwb: 3 issues
+2026-12-16 02:36:49,934 [    INFO] [27/30] sub-V116/sub-V116_ses-03122018_ecephys.nwb: 2 issues
+2026-12-16 02:36:50,366 [    INFO] [28/30] sub-V116/sub-V116_ses-03082018_ecephys.nwb: 3 issues
+2026-12-16 02:36:50,758 [    INFO] [29/30] sub-V116/sub-V116_ses-03092018_ecephys.nwb: 3 issues
+2026-12-16 02:36:50,828 [    INFO] [30/30] sub-V116/sub-V116_ses-03102018_ecephys.nwb: 3 issues
+2026-12-16 02:36:52,008 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 154
+By severity:
+  ERROR: 32
+  WARNING: 92
+  INFO: 30
+By validator:
+  nwbinspector: 92
+  pynwb: 32
+  dandi: 30
+By standard:
+  N/A: 92
+  NWB: 32
+  DANDI-LAYOUT: 30
+2026-12-16 02:36:52,008 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.36.18Z-3995.log
+2026-12-16 02:36:52,632 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.36.52Z-12282.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
